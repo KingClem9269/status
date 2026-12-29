@@ -15,9 +15,8 @@
 
 
 name: Update Template CI
+# By hand only: GitHub refuses that this run changes the workflows, it failed every day.
 on:
-  schedule:
-    - cron: "0 0 * * *"
   repository_dispatch:
     types: [update_template]
   workflow_dispatch:

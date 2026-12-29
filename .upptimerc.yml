@@ -16,6 +16,9 @@ sites:
       - 200
   - name: Website — social-pay.io
     url: https://social-pay.io
+  - name: Payment monitoring
+    # 200 while the watch over payments and refunds does its round, 503 when it has stopped.
+    url: https://fzttibmnhhhigvpuqnky.supabase.co/functions/v1/health-check/watch
 
 assignees:
   - KingClem9269
